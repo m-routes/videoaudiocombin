@@ -1,0 +1,9 @@
+merger_log.txt
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
